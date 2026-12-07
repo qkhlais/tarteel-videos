@@ -1,9 +1,18 @@
 {
- "updated": 1796630304,
+ "updated": 1796680164,
  "user": {
   "name": ""
  },
  "videos": [
+  {
+   "id": "7716666548479413556",
+   "title": "من أصوات الحلقات نستمع إلى أعذب التلاوات  - صهيب الصبحي #خليص #جدة #مكة #تحفيظ_خليص #تلاوات",
+   "date": 1796676581,
+   "duration": 88,
+   "cover": "tiktok/covers/7716666548479413556.jpg",
+   "embed": "https://www.tiktok.com/player/v1/7716666548479413556?music_info=1&description=1&autoplay=1&loop=1&utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j",
+   "url": "https://www.tiktok.com/@qkhlais/video/7716666548479413556?utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j"
+  },
   {
    "id": "7715051609771740468",
    "title": "60 ثانية من الفرح.. تختصر رحلة من الصبر والاجتهاد! 🌿📖 حمدة محمد البلادي تختم القرآن الكريم كاملاً ضمن الحلقة الفردية بمركز الشرق لتحفيظ القرآن الكريم، في مشهد احتفالي بدار رياض الجنة بمحافظة خليص. ما أجمل أن تكون أعظم إنجازاتنا مع كتاب الله ❤️ اللهم اجعل القرآن ربيع قلبها ونور دربها. #ختم_القرآن #تحفيظ_القرآن #حافظات_القرآن #ترتيل #خليص #السعودية",
@@ -174,15 +183,6 @@
    "cover": "tiktok/covers/7687657260809489671.jpg",
    "embed": "https://www.tiktok.com/player/v1/7687657260809489671?music_info=1&description=1&autoplay=1&loop=1&utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j",
    "url": "https://www.tiktok.com/@qkhlais/video/7687657260809489671?utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j"
-  },
-  {
-   "id": "7687657257219214612",
-   "title": "ساهم بـ 26 ريالًا في تحفيظ القرآن الكريم",
-   "date": 1789922190,
-   "duration": 19,
-   "cover": "tiktok/covers/7687657257219214612.jpg",
-   "embed": "https://www.tiktok.com/player/v1/7687657257219214612?music_info=1&description=1&autoplay=1&loop=1&utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j",
-   "url": "https://www.tiktok.com/@qkhlais/video/7687657257219214612?utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j"
   }
  ]
 }
