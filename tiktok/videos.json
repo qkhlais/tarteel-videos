@@ -1,9 +1,18 @@
 {
- "updated": 1797830857,
+ "updated": 1797875556,
  "user": {
   "name": ""
  },
  "videos": [
+  {
+   "id": "7721811040765283605",
+   "title": "🌱 من براعم القرآن الكريم.. تلاوة بصوت القارئ الصغير ياسر عبدالمجيد النوري من حلقات مركز غرب خليص، ضمن برنامج «تراتيل». 🎙️📖 #القرآن_الكريم #تلاوة_قرآنية #أطفال_القرآن #تحفيظ_خليص #تراتيل  #تلاوات #جدة #خليص #مكة",
+   "date": 1797874243,
+   "duration": 106,
+   "cover": "tiktok/covers/7721811040765283605.jpg",
+   "embed": "https://www.tiktok.com/player/v1/7721811040765283605?music_info=1&description=1&autoplay=1&loop=1&utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j",
+   "url": "https://www.tiktok.com/@qkhlais/video/7721811040765283605?utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j"
+  },
   {
    "id": "7716666548479413556",
    "title": "من أصوات الحلقات نستمع إلى أعذب التلاوات  - صهيب الصبحي #خليص #جدة #مكة #تحفيظ_خليص #تلاوات",
@@ -174,15 +183,6 @@
    "cover": "tiktok/covers/7690094379838573825.jpg",
    "embed": "https://www.tiktok.com/player/v1/7690094379838573825?music_info=1&description=1&autoplay=1&loop=1&utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j",
    "url": "https://www.tiktok.com/@qkhlais/video/7690094379838573825?utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j"
-  },
-  {
-   "id": "7687657260809489671",
-   "title": "ساهم بـ 26 ريالًا في تحفيظ القرآن الكريم",
-   "date": 1789922190,
-   "duration": 20,
-   "cover": "tiktok/covers/7687657260809489671.jpg",
-   "embed": "https://www.tiktok.com/player/v1/7687657260809489671?music_info=1&description=1&autoplay=1&loop=1&utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j",
-   "url": "https://www.tiktok.com/@qkhlais/video/7687657260809489671?utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j"
   }
  ]
 }
