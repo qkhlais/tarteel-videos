@@ -1,9 +1,18 @@
 {
- "updated": 1798734056,
+ "updated": 1798766520,
  "user": {
   "name": ""
  },
  "videos": [
+  {
+   "id": "7725603752106839304",
+   "title": "أجر يستمر وأنت نايم بـ ريــــــ50ــــــال ساهم في حلقة تحفيظ قرآن مع جمعية ترتيل",
+   "date": 1798757297,
+   "duration": 13,
+   "cover": "tiktok/covers/7725603752106839304.jpg",
+   "embed": "https://www.tiktok.com/player/v1/7725603752106839304?music_info=1&description=1&autoplay=1&loop=1&utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j",
+   "url": "https://www.tiktok.com/@qkhlais/video/7725603752106839304?utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j"
+  },
   {
    "id": "7724625260846402817",
    "title": "آيات تُتلى ، وقلوب تنصت ، وأصوات تحمل جمال كتاب الله💚  من برنامج تلاوات جمعية ترتيل ، نشارككم تلاوات طلابنا ، سائلين الله أن يجعل القرآن ربيع قلوبهم #جمعية_ترتيل #تلاوات_قرآنية #أهل_القرآن",
@@ -174,15 +183,6 @@
    "cover": "tiktok/covers/7694416250314722580.jpg",
    "embed": "https://www.tiktok.com/player/v1/7694416250314722580?music_info=1&description=1&autoplay=1&loop=1&utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j",
    "url": "https://www.tiktok.com/@qkhlais/video/7694416250314722580?utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j"
-  },
-  {
-   "id": "7694412681402535188",
-   "title": "من مجمع حلقات جامع الجفالي التابع لمركز غرب خليص لتحفيظ القرآن الكريم #تحفيظ_خليص #خليص #تلاوة #قرآن",
-   "date": 1791495067,
-   "duration": 7,
-   "cover": "tiktok/covers/7694412681402535188.jpg",
-   "embed": "https://www.tiktok.com/player/v1/7694412681402535188?music_info=1&description=1&autoplay=1&loop=1&utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j",
-   "url": "https://www.tiktok.com/@qkhlais/video/7694412681402535188?utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j"
   }
  ]
 }
