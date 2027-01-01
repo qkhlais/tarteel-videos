@@ -1,9 +1,18 @@
 {
- "updated": 1798807400,
+ "updated": 1798841610,
  "user": {
   "name": ""
  },
  "videos": [
+  {
+   "id": "7725920108698209588",
+   "title": "كلمة المدير التنفيذي للجمعية الخيرية لتحفيظ القرآن الكريم بمحافظة خليص، أ. عبدالرحيم نافع الصبحي، بمناسبة تدشين التحول الرقمي وإطلاق تطبيق ترتيل. خطوة جديدة لتطوير العمل القرآني وتسخير التقنية في خدمة كتاب الله 📱📖 #ترتيل #تطبيق_ترتيل #التحول_الرقمي #تحفيظ_القرآن #خليص",
+   "date": 1798830968,
+   "duration": 138,
+   "cover": "tiktok/covers/7725920108698209588.jpg",
+   "embed": "https://www.tiktok.com/player/v1/7725920108698209588?music_info=1&description=1&autoplay=1&loop=1&utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j",
+   "url": "https://www.tiktok.com/@qkhlais/video/7725920108698209588?utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j"
+  },
   {
    "id": "7725603752106839304",
    "title": "أجر يستمر وأنت نايم بـ ريــــــ50ــــــال ساهم في حلقة تحفيظ قرآن مع جمعية ترتيل",
@@ -174,15 +183,6 @@
    "cover": "tiktok/covers/7694656314382978322.jpg",
    "embed": "https://www.tiktok.com/player/v1/7694656314382978322?music_info=1&description=1&autoplay=1&loop=1&utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j",
    "url": "https://www.tiktok.com/@qkhlais/video/7694656314382978322?utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j"
-  },
-  {
-   "id": "7694416250314722580",
-   "title": "حلقة القاعدة النورانية بجامع الجفالي بخليص #القاعدةالنورانية #تحفيظ_خليص #خليص #قرآن #تلاوة",
-   "date": 1791495899,
-   "duration": 10,
-   "cover": "tiktok/covers/7694416250314722580.jpg",
-   "embed": "https://www.tiktok.com/player/v1/7694416250314722580?music_info=1&description=1&autoplay=1&loop=1&utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j",
-   "url": "https://www.tiktok.com/@qkhlais/video/7694416250314722580?utm_campaign=tt4d_open_api&utm_source=sbaw6enl9klx0pyn1j"
   }
  ]
 }
